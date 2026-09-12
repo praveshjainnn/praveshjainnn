@@ -48,9 +48,6 @@ My goal is to solve real-world problems and build impactful projects using intel
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-<h2 align="center">
-  <span style="color:#ff6b6b;">⚠️ Using my repo for your college project? Sure, take the code… but at least ⭐ the repo and follow me before submitting my hard work as yours. 😌😂</span>
-</h2>
 
 ## 📈 Contribution Activity
 
@@ -60,4 +57,4 @@ My goal is to solve real-world problems and build impactful projects using intel
 
 </div>
 
-⭐️ From [Pravesh Jain](https://github.com/praveshjainnn)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:8B5CF6,100:EC4899&height=150&section=header&text=Using%20my%20repo%3F%20Sure%2C%20take%20the%20code...%20⭐%20Follow%20me!&fontSize=25&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
