@@ -1,60 +1,34 @@
+<p align="center">
+  <img src="./assets/comics/cover.svg" width="100%" alt="Pravesh Jain, your friendly neighborhood AI/ML developer. Spider-Man swings over the city." />
+</p>
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=EC4899&center=true&vCenter=true&width=600&lines=Heyyy!+I'm+Pravesh+Jain" alt="Typing SVG" />
+<p align="center">
+  <strong><a href="https://praveshjainnn.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/pravesh-jain-bb2b59320/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:praveshjain553@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/praveshjain/">LeetCode</a></strong>
+</p>
 
-<h3 align="center">AI/ML | Data Scientist | Developer</h3>
+### Meanwhile, in Pune…
 
-### 👨‍💻 About Me
-I am a dedicated student and aspiring professional in **Artificial Intelligence, Machine Learning, and Data Science**, with interests in **Deep Learning, Computer Vision, Data Engineering, and AI**.  
-My goal is to solve real-world problems and build impactful projects using intelligent data-driven solutions.
+I'm **Pravesh Jain**. I study AI and Data Science at Vishwakarma University and lead AI and software at **YuktiX**. I like building experiments you can play with.
 
-- 📧 Reach me at: **praveshjain553@gmail.com**
-- 🌱 Currently learning: **[DSA and ML and DL]**
--    Contributor in both the Open Source Track and AI Agents Track for GSSoC 2026 by **GirlScript Summer of Code Foundation**
+I'm also a **GirlScript Summer of Code 2026** contributor on the Open Source and AI Agents tracks.
 
+### In this issue
 
-![Visitor Count](https://count.getloli.com/get/@praveshjainnn?theme=gelbooru)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/praveshjainnn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pravesh-jain-bb2b59320/)
-[![Gmail](https://img.shields.io/badge/Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:praveshjain553@gmail.com)
+<p align="center">
+  <a href="https://github.com/praveshjainnn/NetpulseAi-Computer-Networks"><img width="32%" src="./assets/comics/netpulse.svg" alt="NetPulse AI repository" /></a>
+  <a href="https://github.com/praveshjainnn/CollabAI"><img width="32%" src="./assets/comics/collabai.svg" alt="CollabAI repository" /></a>
+  <a href="https://github.com/praveshjainnn/tod-phod"><img width="32%" src="./assets/comics/tod-phod.svg" alt="Tod Phod repository" /></a>
+</p>
 
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=tokyonight)
+- **[NetPulse AI](https://github.com/praveshjainnn/NetpulseAi-Computer-Networks)** · Can a learning algorithm beat an equal split? Run three strategies against the same simulated 5G traffic and watch the results live.
+- **[CollabAI](https://github.com/praveshjainnn/CollabAI)** · Write in the same document with teammates and an AI assistant. Yjs merges simultaneous edits as you type.
+- **[Tod Phod](https://github.com/praveshjainnn/tod-phod)** · Take a spin through six Mumbai-inspired districts in a Three.js driving game. [Play in your browser →](https://praveshjainnn.github.io/tod-phod/)
 
-</div>
+### My toolkit
 
+**Machine learning** &nbsp; `Python` `PyTorch` `TensorFlow` `scikit-learn` `pandas`<br>
+**Web apps** &nbsp; `JavaScript` `React` `Next.js` `FastAPI` `PostgreSQL` `Docker`
 
-### 🛠️ Languages and Tools:
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+[**Explore all repositories →**](https://github.com/praveshjainnn?tab=repositories)
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### DevOps & Tools
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=praveshjainnn&theme=tokyonight&hide_border=true&background=0D1117)](https://git.io/streak-stats)
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:8B5CF6,100:EC4899&height=150&section=header&text=Using%20my%20repo%3F%20Sure%2C%20take%20the%20code...%20⭐%20Follow%20me!&fontSize=25&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
+<a href="https://github.com/praveshjainnn?tab=repositories"><img width="100%" src="./assets/comics/continued.svg" alt="To be continued… Explore all of Pravesh's repositories." /></a>
